@@ -36,16 +36,16 @@ export const experiences: Experience[] = [
     ],
   },
   {
-    role: 'Salesforce Engineer',
+    role: 'Technical Business Analyst',
     company: 'Deloitte Consulting',
     location: 'Hyderabad, India',
     period: 'Jan 2023 — Sep 2024',
     tags: ['Apex & LWC', 'REST APIs', 'Automation'],
     highlights: [
-      'Developed workflow and data-processing automations using Apex, Salesforce Flows, and REST APIs, reducing manual processing effort by 30%.',
-      'Migrated legacy Aura components to Lightning Web Components, improving UI performance and reducing component load times by 25%.',
-      'Supported delivery from requirements and implementation through testing, UAT, deployment, production releases, and troubleshooting.',
-      'Worked with clients and engineering teams to translate business and data requirements into configurations, validation rules, integrations, and application enhancements.',
+      'Worked with client stakeholders to map CRM workflows and integration needs, turning requests into user stories, acceptance criteria and solution concepts for developers.',
+      'Managed assigned CRM changes in Jira, tracking priorities, owners, deadlines and dependencies and keeping client teams informed of delivery progress and upcoming releases.',
+      'Compared CRM records with connected systems via REST API payloads, then worked with developerson validation and automation changes that reduced manual processing effort by 30%.',
+      'Coordinated functional testing and UAT with client teams, tracked defects and open decisions, and supported release readiness and post-release issue resolution.',
     ],
   },
   {
